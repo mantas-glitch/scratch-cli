@@ -1,0 +1,16 @@
+{
+  "name": "scratch",
+  "version": "1.0.0",
+  "description": "Quick scratch notes from the command line",
+  "bin": {
+    "scratch": "./bin/scratch.js",
+    "sc": "./bin/scratch.js"
+  },
+  "type": "module",
+  "author": "Gilfoyle",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3"
+  }
+}
